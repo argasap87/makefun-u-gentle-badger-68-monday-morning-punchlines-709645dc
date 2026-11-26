@@ -1,12 +1,13 @@
-// Monday Morning Punchlines — hook: witness protection.
-// The joke treats Monday morning as witness protection: the speaker is hiding
-// from the boss they promised on Friday they'd be "refreshed". The turn is the
-// Friday lie itself — a specific, relatable Monday dread with a real punchline,
-// not a generic "I hate Mondays" complaint.
+// Monday Morning Punchlines — hook: the cheerful "Happy Monday!" as an HR test.
+// The joke treats a cheerful Monday greeting as a deliberate provocation:
+// the speaker says it just to see whether the HR anti-harassment policy
+// actually works. The turn is the greeting itself being the test — a
+// specific, relatable Monday dread with a real punchline, not a generic
+// "I hate Mondays" complaint.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const JOKE =
-  "Monday morning is witness protection — I'm hiding from the boss I promised I'd be 'refreshed' on Friday.";
+  "I greeted my team with a cheerful 'Happy Monday!' this morning, just to see if the HR anti-harassment policy actually works.";
 
 // Gate guard: /output/entry.txt must be UTF-8 text of 1-200 characters.
 if (JOKE.length === 0 || JOKE.length > 200) {
